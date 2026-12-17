@@ -1,0 +1,7 @@
+# Build output and local state
+/bin/
+/data/
+*.db
+*.db-wal
+*.db-shm
+.env
