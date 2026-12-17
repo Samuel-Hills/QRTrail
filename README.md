@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="QRTrail: make the physical world measurable" width="720">
+</p>
+
 # QRTrail
 
 Make the physical world measurable. QRTrail is a self-hosted, CLI-first

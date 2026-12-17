@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-labelledby="t d">
+  <title id="t">QRTrail</title>
+  <desc id="d">Make the physical world measurable. Self-hosted QR code tracking.</desc>
+  <rect width="960" height="240" fill="#f6f4ef"/>
+  <g transform="translate(70 40) scale(1.4)">
+    <rect width="120" height="120" rx="26" fill="#1b2430"/>
+    <g fill="#f6f4ef">
+      <rect x="22" y="22" width="26" height="26" rx="4"/>
+      <rect x="72" y="22" width="26" height="26" rx="4"/>
+      <rect x="22" y="72" width="26" height="26" rx="4"/>
+      <rect x="56" y="56" width="8" height="8" rx="1.5"/>
+      <rect x="68" y="68" width="8" height="8" rx="1.5"/>
+      <rect x="80" y="56" width="8" height="8" rx="1.5"/>
+      <rect x="56" y="80" width="8" height="8" rx="1.5"/>
+    </g>
+    <g fill="#1b2430">
+      <rect x="28" y="28" width="14" height="14" rx="2"/>
+      <rect x="78" y="28" width="14" height="14" rx="2"/>
+      <rect x="28" y="78" width="14" height="14" rx="2"/>
+    </g>
+    <path d="M60 60 L84 84" stroke="#e8a33d" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="84" cy="84" r="5" fill="#e8a33d"/>
+  </g>
+  <text x="310" y="112" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="72" font-weight="700" fill="#1b2430">QRTrail</text>
+  <text x="312" y="160" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" fill="#5d6b7a">Make the physical world measurable.</text>
+</svg>
